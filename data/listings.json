@@ -1,6 +1,86 @@
 {
   "listings": [
     {
+      "id": "arenda_5007984701",
+      "source": "arenda",
+      "source_name": "Arenda.az",
+      "link": "https://arenda.az/kiraye-gunluk-1-otaqli-kohne-tikili-sebail-rayonu-iceriseher-metrosu-nazirler-kabinetinin-yaninda",
+      "price": 50,
+      "title": "Kirayə (günlük) Köhnə Tikili",
+      "district": "Səbail",
+      "rooms": 1,
+      "area": 42.0,
+      "floor": 3,
+      "total_floors": 5,
+      "photo": "https://arenda.az/uploads/emlak/thumbs/homepage/93b56320ab39c721d0447eff17b7a9ef.jpg",
+      "property_type": "menzil",
+      "deal_type": "kiraye",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851273.0889978
+    },
+    {
+      "id": "arenda_7820435968",
+      "source": "arenda",
+      "source_name": "Arenda.az",
+      "link": "https://arenda.az/kiraye-gunluk-2-otaqli-yeni-tikili-nesimi-rayonu-28-may-metrosu-metro-28-may-1",
+      "price": 50,
+      "title": "Kirayə (günlük) Yeni Tikili",
+      "district": "Nəsimi",
+      "rooms": 2,
+      "area": 80.0,
+      "floor": 13,
+      "total_floors": 16,
+      "photo": "https://arenda.az/uploads/emlak/thumbs/homepage/8f6ab4c32dd0a6f91473ced0a50151f8.jpg",
+      "property_type": "menzil",
+      "deal_type": "kiraye",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851273.0889993
+    },
+    {
+      "id": "arenda_9258589391",
+      "source": "arenda",
+      "source_name": "Arenda.az",
+      "link": "https://arenda.az/satilir-2-otaqli-kohne-tikili-xetai-rayonu-ehmedli-metrosu-sarayeva-20-1",
+      "price": 198000,
+      "title": "Satılır Köhnə Tikili",
+      "district": "Xətai",
+      "rooms": 2,
+      "area": 60.0,
+      "floor": 7,
+      "total_floors": 9,
+      "photo": "https://arenda.az/uploads/emlak/thumbs/homepage/a5951edd4d64eee79a90a781be8f6e40.jpeg",
+      "property_type": "menzil",
+      "deal_type": "kiraye",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851273.0889995
+    },
+    {
+      "id": "arenda_3660629069",
+      "source": "arenda",
+      "source_name": "Arenda.az",
+      "link": "https://arenda.az/satilir-3-otaqli-heyet-evi-villa-suraxani-rayonu-bulbule-qes-baki-suraxani-bulbule-vuqar-bedelov-kucesi-1-ci-donge-giris-11a",
+      "price": 120000,
+      "title": "Satılır Həyət evi/villa",
+      "district": "Suraxanı",
+      "rooms": 3,
+      "area": 60.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://arenda.az/uploads/emlak/thumbs/homepage/b7b7f943430ed747de54ed6d30eace03.jpeg",
+      "property_type": "ev_villa",
+      "deal_type": "kiraye",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851273.0890012
+    },
+    {
       "id": "yeniemlak_274012",
       "source": "yeniemlak",
       "source_name": "YeniEmlak.az",
@@ -18,7 +98,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331187
+      "timestamp": 1798851277.6998246
     },
     {
       "id": "yeniemlak_273712",
@@ -38,7 +118,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331194
+      "timestamp": 1798851277.6998255
     },
     {
       "id": "yeniemlak_267056",
@@ -58,7 +138,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331197
+      "timestamp": 1798851277.6998258
     },
     {
       "id": "yeniemlak_268962",
@@ -78,7 +158,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331197
+      "timestamp": 1798851277.6998262
     },
     {
       "id": "yeniemlak_192941",
@@ -98,7 +178,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.53312
+      "timestamp": 1798851277.6998267
     },
     {
       "id": "yeniemlak_267861",
@@ -118,7 +198,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331202
+      "timestamp": 1798851277.699827
     },
     {
       "id": "yeniemlak_254204",
@@ -138,7 +218,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331204
+      "timestamp": 1798851277.6998272
     },
     {
       "id": "yeniemlak_267617",
@@ -158,7 +238,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331204
+      "timestamp": 1798851277.6998274
     },
     {
       "id": "yeniemlak_264027",
@@ -178,7 +258,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331209
+      "timestamp": 1798851277.6998277
     },
     {
       "id": "yeniemlak_264070",
@@ -198,7 +278,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331209
+      "timestamp": 1798851277.699828
     },
     {
       "id": "yeniemlak_234566",
@@ -218,7 +298,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.533121
+      "timestamp": 1798851277.6998281
     },
     {
       "id": "yeniemlak_189426",
@@ -238,7 +318,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.533121
+      "timestamp": 1798851277.6998284
     },
     {
       "id": "yeniemlak_189418",
@@ -258,7 +338,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331213
+      "timestamp": 1798851277.6998284
     },
     {
       "id": "yeniemlak_238267",
@@ -278,7 +358,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331213
+      "timestamp": 1798851277.6998286
     },
     {
       "id": "yeniemlak_220884",
@@ -298,7 +378,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331216
+      "timestamp": 1798851277.699829
     },
     {
       "id": "yeniemlak_261951",
@@ -318,7 +398,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331216
+      "timestamp": 1798851277.6998293
     },
     {
       "id": "yeniemlak_260984",
@@ -338,7 +418,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331218
+      "timestamp": 1798851277.6998296
     },
     {
       "id": "yeniemlak_262089",
@@ -358,7 +438,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331218
+      "timestamp": 1798851277.6998298
     },
     {
       "id": "yeniemlak_260387",
@@ -378,7 +458,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331225
+      "timestamp": 1798851277.6998305
     },
     {
       "id": "yeniemlak_248926",
@@ -398,7 +478,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331225
+      "timestamp": 1798851277.6998305
     },
     {
       "id": "yeniemlak_215152",
@@ -418,7 +498,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331225
+      "timestamp": 1798851277.6998308
     },
     {
       "id": "yeniemlak_250432",
@@ -438,7 +518,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331228
+      "timestamp": 1798851277.699831
     },
     {
       "id": "yeniemlak_245986",
@@ -458,227 +538,227 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331228
+      "timestamp": 1798851277.699831
     },
     {
-      "id": "yeniemlak_253993",
+      "id": "yeniemlak_184764",
       "source": "yeniemlak",
       "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-3-otaqli-bina-evi-menzil-sumqayit-seh-saray-mtk-253993",
-      "price": 157000,
-      "title": "Satılır Bina evi menzil 86 m2 Sumqayıt, Sumqayıt şəh.",
-      "district": "Satılır Bina evi menzil 86 m2 Sumqayıt, Sumqayıt ş",
+      "link": "https://www.yeniemlak.az/elan/satilir-2-otaqli-bina-evi-menzil-42-ci-mehelle-42-ci-mehelle-184764",
+      "price": 89000,
+      "title": "Satılır Bina evi menzil 50 m2 Sumqayıt, 42-ci məhəllə",
+      "district": "Satılır Bina evi menzil 50 m2 Sumqayıt, 42-ci məhə",
       "rooms": null,
-      "area": 86.0,
+      "area": 50.0,
       "floor": null,
       "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/26122026W253993.jpeg",
+      "photo": "https://www.yeniemlak.az/get-img/02012027W184764.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.533123
+      "timestamp": 1798851277.6998312
     },
     {
-      "id": "yeniemlak_274979",
+      "id": "yeniemlak_191170",
       "source": "yeniemlak",
       "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-6-sot-torpaq-sahesi-novxani-murad-market-yaxinligi-274979",
-      "price": 97000,
-      "title": "Satılır Torpaq sahəsi 6 sot Abşeron, Novxanı",
-      "district": "Novxanı",
+      "link": "https://www.yeniemlak.az/elan/satilir-1-otaqli-bina-evi-menzil-10-cu-mikrorayon-10mkr-191170",
+      "price": 73000,
+      "title": "Satılır Bina evi menzil 41 m2 Sumqayıt, 10-cu mikrorayon",
+      "district": "Satılır Bina evi menzil 41 m2 Sumqayıt, 10-cu mikr",
+      "rooms": null,
+      "area": 41.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://www.yeniemlak.az/get-img/02012027W191170.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851277.6998315
+    },
+    {
+      "id": "yeniemlak_761831",
+      "source": "yeniemlak",
+      "source_name": "YeniEmlak.az",
+      "link": "https://www.yeniemlak.az/elan/satilir-3-otaqli-bina-evi-menzil-16-ci-mehelle-16-mehelle-761831",
+      "price": 208000,
+      "title": "Satılır Bina evi menzil 151 m2 Sumqayıt, 16-cı məhəllə",
+      "district": "Satılır Bina evi menzil 151 m2 Sumqayıt, 16-cı məh",
+      "rooms": null,
+      "area": 151.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://www.yeniemlak.az/get-img/02012027W761831.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851277.6998317
+    },
+    {
+      "id": "yeniemlak_113211",
+      "source": "yeniemlak",
+      "source_name": "YeniEmlak.az",
+      "link": "https://www.yeniemlak.az/elan/satilir-2-otaqli-bina-evi-menzil-3-cu-mikrorayon-3mkr-113211",
+      "price": 95000,
+      "title": "Satılır Bina evi menzil 50 m2 Sumqayıt, 3-cü mikrorayon",
+      "district": "Satılır Bina evi menzil 50 m2 Sumqayıt, 3-cü mikro",
+      "rooms": null,
+      "area": 50.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://www.yeniemlak.az/get-img/02012027W113211.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851277.699832
+    },
+    {
+      "id": "yeniemlak_148847",
+      "source": "yeniemlak",
+      "source_name": "YeniEmlak.az",
+      "link": "https://www.yeniemlak.az/elan/satilir-2-otaqli-bina-evi-menzil-10-cu-mikrorayon-10mkr-148847",
+      "price": 153000,
+      "title": "Satılır Bina evi menzil 85 m2 Sumqayıt, 10-cu mikrorayon",
+      "district": "Satılır Bina evi menzil 85 m2 Sumqayıt, 10-cu mikr",
+      "rooms": null,
+      "area": 85.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://www.yeniemlak.az/get-img/02012027W148847.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851277.6998322
+    },
+    {
+      "id": "yeniemlak_215336",
+      "source": "yeniemlak",
+      "source_name": "YeniEmlak.az",
+      "link": "https://www.yeniemlak.az/elan/satilir-2-otaqli-bina-evi-menzil-saray-jasmin-215336",
+      "price": 98000,
+      "title": "Satılır Bina evi menzil 63.5 m2 Abşeron, Saray",
+      "district": "Satılır Bina evi menzil 63.5 m2 Abşeron, Saray 980",
+      "rooms": null,
+      "area": 63.5,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://www.yeniemlak.az/get-img/02012027W215336.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851277.6998322
+    },
+    {
+      "id": "yeniemlak_163101",
+      "source": "yeniemlak",
+      "source_name": "YeniEmlak.az",
+      "link": "https://www.yeniemlak.az/elan/satilir-2-5-sot-torpaq-sahesi-xezer-baglari-xezer-baglari-163101",
+      "price": 27500,
+      "title": "Satılır Torpaq sahəsi 2.5 sot Sumqayıt, Xəzər bağları",
+      "district": "Xəzər",
       "rooms": null,
       "area": null,
       "floor": null,
       "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274979.jpeg",
+      "photo": "https://www.yeniemlak.az/get-img/02012027W163101.jpg",
       "property_type": "torpaq",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.533123
+      "timestamp": 1798851277.6998327
     },
     {
-      "id": "yeniemlak_274950",
+      "id": "yeniemlak_190037",
       "source": "yeniemlak",
       "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-6-sot-torpaq-sahesi-sabuncu-rayonu-sea-breeze-sea-breeze-satis-ofisi-ile-274950",
-      "price": 108000,
-      "title": "Satılır Torpaq sahəsi 6 sot Bakı, Sabunçu rayonu",
-      "district": "Sabunçu",
+      "link": "https://www.yeniemlak.az/elan/satilir-3-otaqli-bina-evi-menzil-sumqayit-bulvari-sumqayit-rezidens-190037",
+      "price": 192000,
+      "title": "Satılır Bina evi menzil 111 m2 Sumqayıt, Sumqayıt Bulvarı",
+      "district": "Satılır Bina evi menzil 111 m2 Sumqayıt, Sumqayıt ",
       "rooms": null,
-      "area": null,
+      "area": 111.0,
       "floor": null,
       "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274950.jpeg",
-      "property_type": "torpaq",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832116.5331233
-    },
-    {
-      "id": "yeniemlak_274911",
-      "source": "yeniemlak",
-      "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-3-otaqli-bina-evi-menzil-nerimanov-rayonu-faiq-yusifov-kucesi-nerimanov-274911",
-      "price": 570000,
-      "title": "Satılır Bina evi menzil 115 m2 Bakı, Nərimanov rayonu",
-      "district": "Nərimanov",
-      "rooms": null,
-      "area": 115.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274911.jpeg",
+      "photo": "https://www.yeniemlak.az/get-img/02012027W190037.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331233
+      "timestamp": 1798851277.699833
     },
     {
-      "id": "yeniemlak_274934",
+      "id": "yeniemlak_116764",
       "source": "yeniemlak",
       "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-3-sot-torpaq-sahesi-sabuncu-rayonu-yeni-ramana-yeni-ramana-merkezi-kuche-82-274934",
-      "price": 85000,
-      "title": "Satılır Torpaq sahəsi 3 sot Bakı, Sabunçu rayonu",
-      "district": "Sabunçu",
+      "link": "https://www.yeniemlak.az/elan/satilir-5-otaqli-obyekt-sumqayit-seh-merkez-116764",
+      "price": 1000000,
+      "title": "Satılır Obyekt 200 m2 Sumqayıt, Sumqayıt şəh.",
+      "district": "Satılır Obyekt 200 m2 Sumqayıt, Sumqayıt şəh. 1000",
       "rooms": null,
-      "area": null,
+      "area": 200.0,
       "floor": null,
       "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274934.jpg",
-      "property_type": "torpaq",
+      "photo": "https://www.yeniemlak.az/get-img/02012027W116764.jpg",
+      "property_type": "kommersiya",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331233
+      "timestamp": 1798851277.699833
     },
     {
-      "id": "yeniemlak_274856",
+      "id": "yeniemlak_108197",
       "source": "yeniemlak",
       "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-8-otaqli-heyet-evi-villa-sabuncu-rayonu-yeni-ramana-seyid-market-274856",
-      "price": 190000,
-      "title": "Satılır Həyət evi / Villa 250 m2 Bakı, Sabunçu rayonu",
-      "district": "Sabunçu",
+      "link": "https://www.yeniemlak.az/elan/satilir-5-otaqli-obyekt-sumqayit-seh-sumqayit-seheri-108197",
+      "price": 1200000,
+      "title": "Satılır Obyekt 400 m2 Sumqayıt, Sumqayıt şəh.",
+      "district": "Satılır Obyekt 400 m2 Sumqayıt, Sumqayıt şəh. 1200",
       "rooms": null,
-      "area": 250.0,
+      "area": 400.0,
       "floor": null,
       "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274856.jpeg",
-      "property_type": "ev_villa",
+      "photo": "https://www.yeniemlak.az/get-img/02012027W108197.jpg",
+      "property_type": "kommersiya",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331235
+      "timestamp": 1798851277.6998332
     },
     {
-      "id": "yeniemlak_275014",
+      "id": "yeniemlak_243526",
       "source": "yeniemlak",
       "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-3-otaqli-bina-evi-menzil-9-cu-mikrorayon-sumqayit-seher-9-cu-mikrorayon-275014",
-      "price": 147000,
-      "title": "Satılır Bina evi menzil 70 m2 Sumqayıt, 9-cu mikrorayon",
-      "district": "Satılır Bina evi menzil 70 m2 Sumqayıt, 9-cu mikro",
+      "link": "https://www.yeniemlak.az/elan/gunluk-2-otaqli-bina-evi-menzil-nesimi-rayonu-k-sefereliyeva-30-28-may-243526",
+      "price": 45,
+      "title": "Günlük Bina evi menzil 78 m2 Bakı, Nəsimi rayonu",
+      "district": "Nəsimi",
       "rooms": null,
-      "area": 70.0,
+      "area": 78.0,
       "floor": null,
       "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W275014.png",
+      "photo": "https://www.yeniemlak.az/get-img/02012027W243526.jpg",
       "property_type": "menzil",
-      "deal_type": "satis",
+      "deal_type": "kiraye",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331235
-    },
-    {
-      "id": "yeniemlak_274920",
-      "source": "yeniemlak",
-      "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-2-otaqli-heyet-evi-villa-bineqedi-rayonu-bineqedi-qes-bineqedi-qesebesi-274920",
-      "price": 45000,
-      "title": "Satılır Həyət evi / Villa 45 m2 Bakı, Binəqədi rayonu",
-      "district": "Binəqədi",
-      "rooms": null,
-      "area": 45.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274920.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832116.5331237
-    },
-    {
-      "id": "yeniemlak_274909",
-      "source": "yeniemlak",
-      "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-2-otaqli-bina-evi-menzil-1-ci-mehelle-sumqayit-seheri-1-mehell-274909",
-      "price": 105000,
-      "title": "Satılır Bina evi menzil 60 m2 Sumqayıt, 1-ci məhəllə",
-      "district": "Satılır Bina evi menzil 60 m2 Sumqayıt, 1-ci məhəl",
-      "rooms": null,
-      "area": 60.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274909.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832116.5331237
-    },
-    {
-      "id": "yeniemlak_274867",
-      "source": "yeniemlak",
-      "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-4-otaqli-bina-evi-menzil-sabuncu-rayonu-bakixanov-qes-genclik-kuc-274867",
-      "price": 255000,
-      "title": "Satılır Bina evi menzil 125 m2 Bakı, Sabunçu rayonu",
-      "district": "Sabunçu",
-      "rooms": null,
-      "area": 125.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W274867.jpeg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832116.5331237
-    },
-    {
-      "id": "yeniemlak_275008",
-      "source": "yeniemlak",
-      "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/satilir-4-otaqli-heyet-evi-villa-sabuncu-rayonu-ramana-qes-elsen-meherremli-kuces-275008",
-      "price": 99000,
-      "title": "Satılır Həyət evi / Villa 170 m2 Bakı, Sabunçu rayonu",
-      "district": "Sabunçu",
-      "rooms": null,
-      "area": 170.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W275008.jpeg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832116.5331242
+      "timestamp": 1798851277.6998334
     },
     {
       "id": "yeniemlak_274900",
@@ -698,7 +778,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331242
+      "timestamp": 1798851277.6998336
     },
     {
       "id": "yeniemlak_275012",
@@ -718,7 +798,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331244
+      "timestamp": 1798851277.6998339
     },
     {
       "id": "yeniemlak_274965",
@@ -738,7 +818,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331244
+      "timestamp": 1798851277.6998339
     },
     {
       "id": "yeniemlak_274879",
@@ -758,7 +838,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331244
+      "timestamp": 1798851277.699834
     },
     {
       "id": "yeniemlak_274948",
@@ -778,7 +858,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331247
+      "timestamp": 1798851277.6998343
     },
     {
       "id": "yeniemlak_274991",
@@ -798,7 +878,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331247
+      "timestamp": 1798851277.6998346
     },
     {
       "id": "yeniemlak_271522",
@@ -818,7 +898,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.5331247
+      "timestamp": 1798851277.6998346
     },
     {
       "id": "yeniemlak_269808",
@@ -838,7 +918,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.533125
+      "timestamp": 1798851277.6998348
     },
     {
       "id": "yeniemlak_274982",
@@ -858,27 +938,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832116.533125
-    },
-    {
-      "id": "yeniemlak_264237",
-      "source": "yeniemlak",
-      "source_name": "YeniEmlak.az",
-      "link": "https://www.yeniemlak.az/elan/kiraye-1-otaqli-heyet-evi-villa-sebail-rayonu-badamdar-qes-badamdar-accessbankin-qarsi-264237",
-      "price": 120,
-      "title": "Kirayə Həyət evi / Villa 30 m2 Bakı, Səbail rayonu",
-      "district": "Səbail",
-      "rooms": null,
-      "area": 30.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://www.yeniemlak.az/get-img/01012027W264237.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "kiraye",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832116.5331252
+      "timestamp": 1798851277.699835
     },
     {
       "id": "vipemlak_802011",
@@ -898,7 +958,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348871
+      "timestamp": 1798851337.0715666
     },
     {
       "id": "vipemlak_808403",
@@ -918,7 +978,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348876
+      "timestamp": 1798851337.0715673
     },
     {
       "id": "vipemlak_808410",
@@ -938,7 +998,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348876
+      "timestamp": 1798851337.0715678
     },
     {
       "id": "vipemlak_808408",
@@ -958,7 +1018,27 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348878
+      "timestamp": 1798851337.071568
+    },
+    {
+      "id": "vipemlak_808740",
+      "source": "vipemlak",
+      "source_name": "VipEmlak.az",
+      "link": "https://vipemlak.az/tofiq-abbasov-808740.html",
+      "price": 245000,
+      "title": "Nizami rayonu , 8-ci kilometr qəs., 2 otaq",
+      "district": "Nizami",
+      "rooms": 2,
+      "area": null,
+      "floor": 7,
+      "total_floors": 3,
+      "photo": "https://vipemlak.az/uploads/news/homeobject_8087404271795730.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.0715687
     },
     {
       "id": "vipemlak_808736",
@@ -978,7 +1058,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348886
+      "timestamp": 1798851337.0715692
     },
     {
       "id": "vipemlak_808735",
@@ -998,7 +1078,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348888
+      "timestamp": 1798851337.0715694
     },
     {
       "id": "vipemlak_808731",
@@ -1018,7 +1098,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348888
+      "timestamp": 1798851337.0715694
     },
     {
       "id": "vipemlak_808728",
@@ -1038,7 +1118,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234889
+      "timestamp": 1798851337.0715697
     },
     {
       "id": "vipemlak_802327",
@@ -1058,7 +1138,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234889
+      "timestamp": 1798851337.07157
     },
     {
       "id": "vipemlak_802348",
@@ -1078,7 +1158,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348893
+      "timestamp": 1798851337.0715702
     },
     {
       "id": "vipemlak_806848",
@@ -1098,7 +1178,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348893
+      "timestamp": 1798851337.0715704
     },
     {
       "id": "vipemlak_808725",
@@ -1118,7 +1198,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348895
+      "timestamp": 1798851337.0715704
     },
     {
       "id": "vipemlak_808720",
@@ -1138,7 +1218,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348895
+      "timestamp": 1798851337.0715706
     },
     {
       "id": "vipemlak_808719",
@@ -1158,7 +1238,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348897
+      "timestamp": 1798851337.071571
     },
     {
       "id": "vipemlak_808718",
@@ -1178,7 +1258,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.23489
+      "timestamp": 1798851337.0715714
     },
     {
       "id": "vipemlak_808730",
@@ -1198,7 +1278,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348902
+      "timestamp": 1798851337.0715718
     },
     {
       "id": "vipemlak_808727",
@@ -1218,7 +1298,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348902
+      "timestamp": 1798851337.0715718
     },
     {
       "id": "vipemlak_806842",
@@ -1238,7 +1318,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348905
+      "timestamp": 1798851337.0715728
     },
     {
       "id": "vipemlak_806144",
@@ -1258,7 +1338,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234891
+      "timestamp": 1798851337.071573
     },
     {
       "id": "vipemlak_808723",
@@ -1278,7 +1358,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234891
+      "timestamp": 1798851337.071573
     },
     {
       "id": "vipemlak_808722",
@@ -1298,7 +1378,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348912
+      "timestamp": 1798851337.0715733
     },
     {
       "id": "vipemlak_799349",
@@ -1318,7 +1398,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348912
+      "timestamp": 1798851337.0715735
     },
     {
       "id": "vipemlak_806287",
@@ -1338,7 +1418,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348912
+      "timestamp": 1798851337.0715735
     },
     {
       "id": "vipemlak_802613",
@@ -1358,7 +1438,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348914
+      "timestamp": 1798851337.0715737
     },
     {
       "id": "vipemlak_806776",
@@ -1378,7 +1458,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348914
+      "timestamp": 1798851337.071574
     },
     {
       "id": "vipemlak_758914",
@@ -1398,7 +1478,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234892
+      "timestamp": 1798851337.0715742
     },
     {
       "id": "vipemlak_806285",
@@ -1418,7 +1498,87 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234892
+      "timestamp": 1798851337.0715744
+    },
+    {
+      "id": "vipemlak_808742",
+      "source": "vipemlak",
+      "source_name": "VipEmlak.az",
+      "link": "https://vipemlak.az/yasamal-rayon-hesen-bey-zerdabi-prospekti-808742.html",
+      "price": 3400000,
+      "title": "Yasamal rayonu , Yasamal qəs., 8 otaq",
+      "district": "Yasamal",
+      "rooms": 8,
+      "area": null,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://vipemlak.az/uploads/news/homeobject_8087421781100814.jpg",
+      "property_type": "torpaq",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.0715747
+    },
+    {
+      "id": "vipemlak_808741",
+      "source": "vipemlak",
+      "source_name": "VipEmlak.az",
+      "link": "https://vipemlak.az/a.m.serifzade-kuc-808741.html",
+      "price": 69900,
+      "title": "Yasamal rayonu , İnşaatçılar m., 2 otaq",
+      "district": "Yasamal",
+      "rooms": 2,
+      "area": 50.0,
+      "floor": 2,
+      "total_floors": 1,
+      "photo": "https://vipemlak.az/uploads/news/homeobject_808741514281246.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.071575
+    },
+    {
+      "id": "vipemlak_808739",
+      "source": "vipemlak",
+      "source_name": "VipEmlak.az",
+      "link": "https://vipemlak.az/abseron-rayonu-novxani-qesebesi-808739.html",
+      "price": 150000,
+      "title": "Abşeron rayonu , Novxanı qəs., 7 otaq",
+      "district": "Novxanı",
+      "rooms": 7,
+      "area": 360.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://vipemlak.az/uploads/news/homeobject_808739677242901.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.071575
+    },
+    {
+      "id": "vipemlak_808738",
+      "source": "vipemlak",
+      "source_name": "VipEmlak.az",
+      "link": "https://vipemlak.az/d.bunyadzade-kuc-808738.html",
+      "price": 115000,
+      "title": "Yasamal rayonu , İnşaatçılar m., 3 otaq",
+      "district": "Yasamal",
+      "rooms": 3,
+      "area": null,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://vipemlak.az/uploads/news/homeobject_8087384212134898.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.0715754
     },
     {
       "id": "vipemlak_808734",
@@ -1438,7 +1598,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348921
+      "timestamp": 1798851337.0715756
     },
     {
       "id": "vipemlak_808729",
@@ -1458,7 +1618,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348921
+      "timestamp": 1798851337.0715759
     },
     {
       "id": "vipemlak_808721",
@@ -1478,7 +1638,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348924
+      "timestamp": 1798851337.0715759
     },
     {
       "id": "vipemlak_791228",
@@ -1498,7 +1658,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348924
+      "timestamp": 1798851337.071576
     },
     {
       "id": "vipemlak_806846",
@@ -1518,7 +1678,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348924
+      "timestamp": 1798851337.0715764
     },
     {
       "id": "vipemlak_800983",
@@ -1538,7 +1698,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348926
+      "timestamp": 1798851337.0715764
     },
     {
       "id": "vipemlak_808717",
@@ -1558,7 +1718,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348926
+      "timestamp": 1798851337.0715766
     },
     {
       "id": "vipemlak_775265",
@@ -1578,87 +1738,27 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348928
+      "timestamp": 1798851337.0715768
     },
     {
-      "id": "vipemlak_776337",
+      "id": "vipemlak_808737",
       "source": "vipemlak",
       "source_name": "VipEmlak.az",
-      "link": "https://vipemlak.az/masazir-qesebesi-6-nomreli-mektebin-yaxinliginda-776337.html",
-      "price": 80000,
-      "title": "Abşeron rayonu , Masazır qəs., 3 otaq",
-      "district": "Abşeron rayonu , Masazır qəs., 3 otaq ÇOOOOOX TƏCİ",
-      "rooms": 3,
-      "area": null,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://vipemlak.az/uploads/news/homeobject_776337978298467.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832118.2348928
-    },
-    {
-      "id": "vipemlak_808710",
-      "source": "vipemlak",
-      "source_name": "VipEmlak.az",
-      "link": "https://vipemlak.az/bag-evi-buzovna-qes-808710.html",
-      "price": 370000,
-      "title": "Xəzər rayonu , Buzovna qəs., 4 otaq",
-      "district": "Xəzər",
+      "link": "https://vipemlak.az/elsen-meherremli-kucesi-808737.html",
+      "price": 99000,
+      "title": "Sabunçu rayonu , Ramana qəs., 4 otaq",
+      "district": "Sabunçu",
       "rooms": 4,
-      "area": 170.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://vipemlak.az/uploads/news/homeobject_8087101065067627.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832118.2348928
-    },
-    {
-      "id": "vipemlak_808709",
-      "source": "vipemlak",
-      "source_name": "VipEmlak.az",
-      "link": "https://vipemlak.az/deqiq-unvan-ucun-yaz-808709.html",
-      "price": 185000,
-      "title": "Abşeron rayonu , Saray qəs., 6 otaq",
-      "district": "Abşeron rayonu , Saray qəs., 6 otaq Ev 4 sotda 2 m",
-      "rooms": 6,
       "area": null,
       "floor": null,
       "total_floors": null,
-      "photo": "https://vipemlak.az/uploads/news/homeobject_808709637982183.jpg",
+      "photo": "https://vipemlak.az/uploads/news/homeobject_8087372086356270.jpg",
       "property_type": "ev_villa",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234893
-    },
-    {
-      "id": "vipemlak_808695",
-      "source": "vipemlak",
-      "source_name": "VipEmlak.az",
-      "link": "https://vipemlak.az/masazirda-6-sayli-mektebin-yaxin-808695.html",
-      "price": 53000,
-      "title": "Abşeron rayonu , Masazır qəs., 3 otaq",
-      "district": "Abşeron rayonu , Masazır qəs., 3 otaq Masazırda 3 ",
-      "rooms": 3,
-      "area": null,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://vipemlak.az/uploads/news/homeobject_8086952608205177.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832118.234893
+      "timestamp": 1798851337.071577
     },
     {
       "id": "vipemlak_801902",
@@ -1678,7 +1778,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234893
+      "timestamp": 1798851337.0715773
     },
     {
       "id": "vipemlak_788015",
@@ -1698,7 +1798,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348933
+      "timestamp": 1798851337.0715775
     },
     {
       "id": "vipemlak_802302",
@@ -1718,7 +1818,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348933
+      "timestamp": 1798851337.0715775
     },
     {
       "id": "vipemlak_804882",
@@ -1738,7 +1838,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348936
+      "timestamp": 1798851337.0715778
     },
     {
       "id": "vipemlak_808666",
@@ -1758,7 +1858,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348936
+      "timestamp": 1798851337.071578
     },
     {
       "id": "vipemlak_808661",
@@ -1778,7 +1878,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348938
+      "timestamp": 1798851337.0715783
     },
     {
       "id": "vipemlak_808658",
@@ -1798,7 +1898,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348938
+      "timestamp": 1798851337.0715787
     },
     {
       "id": "vipemlak_808647",
@@ -1818,7 +1918,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234894
+      "timestamp": 1798851337.0715787
     },
     {
       "id": "vipemlak_808642",
@@ -1838,7 +1938,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234894
+      "timestamp": 1798851337.071579
     },
     {
       "id": "vipemlak_808641",
@@ -1858,27 +1958,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234894
-    },
-    {
-      "id": "vipemlak_808638",
-      "source": "vipemlak",
-      "source_name": "VipEmlak.az",
-      "link": "https://vipemlak.az/baki-seheri-nesimi-rayonu-808638.html",
-      "price": 1500,
-      "title": "Nəsimi rayonu , Kubinka qəs., 1 otaq",
-      "district": "Nəsimi",
-      "rooms": 1,
-      "area": null,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://vipemlak.az/uploads/news/homeobject_8086384073478067.jpg",
-      "property_type": "ofis",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832118.2348943
+      "timestamp": 1798851337.0715792
     },
     {
       "id": "vipemlak_808724",
@@ -1898,7 +1978,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348943
+      "timestamp": 1798851337.0715795
     },
     {
       "id": "vipemlak_776633",
@@ -1918,7 +1998,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348943
+      "timestamp": 1798851337.0715795
     },
     {
       "id": "vipemlak_792065",
@@ -1938,7 +2018,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348945
+      "timestamp": 1798851337.0715797
     },
     {
       "id": "vipemlak_808702",
@@ -1958,7 +2038,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348945
+      "timestamp": 1798851337.07158
     },
     {
       "id": "vipemlak_808694",
@@ -1978,7 +2058,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348948
+      "timestamp": 1798851337.0715802
     },
     {
       "id": "vipemlak_808674",
@@ -1998,7 +2078,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348948
+      "timestamp": 1798851337.0715804
     },
     {
       "id": "vipemlak_808669",
@@ -2018,7 +2098,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234895
+      "timestamp": 1798851337.0715804
     },
     {
       "id": "vipemlak_808585",
@@ -2038,7 +2118,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234895
+      "timestamp": 1798851337.0715806
     },
     {
       "id": "vipemlak_808583",
@@ -2058,7 +2138,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.234895
+      "timestamp": 1798851337.071581
     },
     {
       "id": "vipemlak_808465",
@@ -2078,7 +2158,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348955
+      "timestamp": 1798851337.071581
     },
     {
       "id": "vipemlak_808443",
@@ -2098,7 +2178,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348955
+      "timestamp": 1798851337.0715814
     },
     {
       "id": "vipemlak_731030",
@@ -2118,47 +2198,27 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832118.2348955
+      "timestamp": 1798851337.0715814
     },
     {
-      "id": "rahatemlak_432865",
+      "id": "rahatemlak_433000",
       "source": "rahatemlak",
       "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432865",
-      "price": 500000,
-      "title": "3 otaqlı yeni tikili",
-      "district": "Yasamal",
-      "rooms": 3,
-      "area": 171.0,
-      "floor": 20,
-      "total_floors": 23,
-      "photo": "https://rahatemlak.az/images/property/432865/thumbnail/mq3snnzwLeIyAMFbRAsFms1uE0.jpg",
+      "link": "https://rahatemlak.az/elan/433000",
+      "price": 1100000,
+      "title": "4 otaqlı yeni tikili",
+      "district": "Xətai",
+      "rooms": 4,
+      "area": 290.0,
+      "floor": 5,
+      "total_floors": 22,
+      "photo": "https://rahatemlak.az/images/property/433000/thumbnail/6BFbTL2TiIQ30zieaQoSZKWnfo.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.785131
-    },
-    {
-      "id": "rahatemlak_432856",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432856",
-      "price": 630000,
-      "title": "9 sot həyət / bağ evi",
-      "district": "630,000 AZN 9 otaqlı 650 m² 9 sot həyət / bağ evi ",
-      "rooms": 9,
-      "area": 650.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/432856/thumbnail/UZOysn65eEhVTCC2QA2ZO3yRUk.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851317
+      "timestamp": 1798851337.4522521
     },
     {
       "id": "rahatemlak_432957",
@@ -2178,87 +2238,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.785132
-    },
-    {
-      "id": "rahatemlak_432818",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432818",
-      "price": 480000,
-      "title": "3 otaqlı yeni tikili",
-      "district": "Nəsimi",
-      "rooms": 3,
-      "area": 164.0,
-      "floor": 15,
-      "total_floors": 19,
-      "photo": "https://rahatemlak.az/images/property/432818/thumbnail/V1JYTtWAYirhJGanrH6SSij1CW.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.785132
-    },
-    {
-      "id": "rahatemlak_432878",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432878",
-      "price": 480000,
-      "title": "8 sot həyət / bağ evi",
-      "district": "480,000 AZN 6 otaqlı 400 m² 8 sot həyət / bağ evi ",
-      "rooms": 6,
-      "area": 400.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/432878/thumbnail/WHJJ3JcXVnuPmI3jma4UlI70as.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.785133
-    },
-    {
-      "id": "rahatemlak_432880",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432880",
-      "price": 420000,
-      "title": "4 otaqlı yeni tikili",
-      "district": "Nəsimi",
-      "rooms": 4,
-      "area": 135.0,
-      "floor": 14,
-      "total_floors": 17,
-      "photo": "https://rahatemlak.az/images/property/432880/thumbnail/soY4P43jjrNdTRK41Fq0BVTB6e.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851331
-    },
-    {
-      "id": "rahatemlak_433224",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/433224",
-      "price": 160000,
-      "title": "6 sot həyət / bağ evi",
-      "district": "160,000 AZN 3 otaqlı 96 m² 6 sot həyət / bağ evi İ",
-      "rooms": 3,
-      "area": 96.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/433224/thumbnail/YiDJfG6bylDylU0AoJVevQzPIo.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851331
+      "timestamp": 1798851337.4522529
     },
     {
       "id": "rahatemlak_433012",
@@ -2278,287 +2258,347 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851334
+      "timestamp": 1798851337.452253
     },
     {
-      "id": "rahatemlak_378312",
+      "id": "rahatemlak_432818",
       "source": "rahatemlak",
       "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/378312",
-      "price": 80000,
-      "title": "2 sot həyət / bağ evi",
-      "district": "Agentlik 80,000 AZN 3 otaqlı 63 m² 2 sot həyət / b",
+      "link": "https://rahatemlak.az/elan/432818",
+      "price": 480000,
+      "title": "3 otaqlı yeni tikili",
+      "district": "Nəsimi",
       "rooms": 3,
-      "area": 63.0,
+      "area": 164.0,
+      "floor": 15,
+      "total_floors": 19,
+      "photo": "https://rahatemlak.az/images/property/432818/thumbnail/V1JYTtWAYirhJGanrH6SSij1CW.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522533
+    },
+    {
+      "id": "rahatemlak_432878",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/432878",
+      "price": 480000,
+      "title": "8 sot həyət / bağ evi",
+      "district": "480,000 AZN 6 otaqlı 400 m² 8 sot həyət / bağ evi ",
+      "rooms": 6,
+      "area": 400.0,
       "floor": null,
       "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/378312/thumbnail/im2SOtmzHV0FmyOAeIuMaffJWY.jpg",
+      "photo": "https://rahatemlak.az/images/property/432878/thumbnail/WHJJ3JcXVnuPmI3jma4UlI70as.jpg",
       "property_type": "ev_villa",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851343
+      "timestamp": 1798851337.452254
     },
     {
-      "id": "rahatemlak_432778",
+      "id": "rahatemlak_432880",
       "source": "rahatemlak",
       "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432778",
-      "price": 87000,
-      "title": "2 otaqlı yeni tikili",
-      "district": "Agentlik 87,000 AZN 2 otaqlı 50 m² 10/11 2 otaqlı ",
-      "rooms": 2,
-      "area": 50.0,
-      "floor": 10,
-      "total_floors": 11,
-      "photo": "https://rahatemlak.az/images/property/432778/thumbnail/mw1r312nwul2OR4eOSMTVppMXR.jpg",
+      "link": "https://rahatemlak.az/elan/432880",
+      "price": 420000,
+      "title": "4 otaqlı yeni tikili",
+      "district": "Nəsimi",
+      "rooms": 4,
+      "area": 135.0,
+      "floor": 14,
+      "total_floors": 17,
+      "photo": "https://rahatemlak.az/images/property/432880/thumbnail/soY4P43jjrNdTRK41Fq0BVTB6e.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851343
+      "timestamp": 1798851337.4522543
     },
     {
-      "id": "rahatemlak_429837",
+      "id": "rahatemlak_433224",
       "source": "rahatemlak",
       "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/429837",
-      "price": 124000,
-      "title": "3 otaqlı yeni tikili",
-      "district": "Agentlik 124,000 AZN 3 otaqlı 85 m² 9/11 3 otaqlı ",
+      "link": "https://rahatemlak.az/elan/433224",
+      "price": 160000,
+      "title": "6 sot həyət / bağ evi",
+      "district": "160,000 AZN 3 otaqlı 96 m² 6 sot həyət / bağ evi İ",
       "rooms": 3,
-      "area": 85.0,
+      "area": 96.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://rahatemlak.az/images/property/433224/thumbnail/YiDJfG6bylDylU0AoJVevQzPIo.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522545
+    },
+    {
+      "id": "rahatemlak_432856",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/432856",
+      "price": 630000,
+      "title": "9 sot həyət / bağ evi",
+      "district": "630,000 AZN 9 otaqlı 650 m² 9 sot həyət / bağ evi ",
+      "rooms": 9,
+      "area": 650.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://rahatemlak.az/images/property/432856/thumbnail/UZOysn65eEhVTCC2QA2ZO3yRUk.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.452255
+    },
+    {
+      "id": "rahatemlak_432981",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/432981",
+      "price": 82000,
+      "title": "2 otaqlı yeni tikili",
+      "district": "Agentlik 82,000 AZN 2 otaqlı 50 m² 9/11 2 otaqlı y",
+      "rooms": 2,
+      "area": 50.0,
       "floor": 9,
       "total_floors": 11,
-      "photo": "https://rahatemlak.az/images/property/429837/thumbnail/NweZ74OlZNLr2hAKOgiwtdglRY.jpg",
+      "photo": "https://rahatemlak.az/images/property/432981/thumbnail/LIC8pGa820CSvsH0UHTt2NTY1e.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851346
+      "timestamp": 1798851337.4522564
     },
     {
-      "id": "rahatemlak_420389",
+      "id": "rahatemlak_419606",
       "source": "rahatemlak",
       "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/420389",
-      "price": 185000,
+      "link": "https://rahatemlak.az/elan/419606",
+      "price": 650,
       "title": "2 otaqlı yeni tikili",
-      "district": "Yasamal",
+      "district": "Xətai",
       "rooms": 2,
-      "area": 57.0,
-      "floor": 5,
-      "total_floors": 14,
-      "photo": "https://rahatemlak.az/images/property/420389/thumbnail/N42dUe5RajNj8SiOj7WKg3C7Rq.jpg",
+      "area": 100.0,
+      "floor": 14,
+      "total_floors": 16,
+      "photo": "https://rahatemlak.az/images/property/419606/thumbnail/vE1HkocsCcOBJ6JJOOUjb86lMU.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851346
+      "timestamp": 1798851337.4522567
     },
     {
-      "id": "rahatemlak_432777",
+      "id": "rahatemlak_417607",
       "source": "rahatemlak",
       "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432777",
-      "price": 88000,
+      "link": "https://rahatemlak.az/elan/417607",
+      "price": 250,
+      "title": "22 m² obyekt",
+      "district": "Agentlik 250 AZN / Aylıq 22 m² 22 m² obyekt Xırdal",
+      "rooms": null,
+      "area": 22.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://rahatemlak.az/images/property/417607/thumbnail/Af66JrplHQ1OEC6ujHY2AQC1nF.jpg",
+      "property_type": "kommersiya",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.452257
+    },
+    {
+      "id": "rahatemlak_420300",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/420300",
+      "price": 62000,
       "title": "2 otaqlı yeni tikili",
-      "district": "Agentlik 88,000 AZN 2 otaqlı 50 m² 6/11 2 otaqlı y",
+      "district": "Agentlik 62,000 AZN 2 otaqlı 44 m² 6/6 2 otaqlı ye",
+      "rooms": 2,
+      "area": 44.0,
+      "floor": 6,
+      "total_floors": 6,
+      "photo": "https://rahatemlak.az/images/property/420300/thumbnail/EQpx3tPntuDi6q6NFSBzClybq5.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.452257
+    },
+    {
+      "id": "rahatemlak_421784",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/421784",
+      "price": 80000,
+      "title": "2 otaqlı yeni tikili",
+      "district": "Agentlik 80,000 AZN 2 otaqlı 60 m² 6/13 2 otaqlı y",
+      "rooms": 2,
+      "area": 60.0,
+      "floor": 6,
+      "total_floors": 13,
+      "photo": "https://rahatemlak.az/images/property/421784/thumbnail/4xSSWADtdFrIFstjgsWciPNGvB.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522574
+    },
+    {
+      "id": "rahatemlak_429553",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/429553",
+      "price": 87000,
+      "title": "2 otaqlı yeni tikili",
+      "district": "Agentlik 87,000 AZN 2 otaqlı 63 m² 6/6 2 otaqlı ye",
+      "rooms": 2,
+      "area": 63.0,
+      "floor": 6,
+      "total_floors": 6,
+      "photo": "https://rahatemlak.az/images/property/429553/thumbnail/8lIG5vEbuWBhhVlJziRpVObBSo.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522576
+    },
+    {
+      "id": "rahatemlak_420161",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/420161",
+      "price": 148000,
+      "title": "2 otaqlı yeni tikili",
+      "district": "Biləcəri",
+      "rooms": 2,
+      "area": 72.0,
+      "floor": 11,
+      "total_floors": 14,
+      "photo": "https://rahatemlak.az/images/property/420161/thumbnail/on00ci7BOvGIQw0TCM09IwHypT.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522579
+    },
+    {
+      "id": "rahatemlak_417544",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/417544",
+      "price": 450,
+      "title": "3 otaqlı yeni tikili",
+      "district": "Agentlik 450 AZN / Aylıq 3 otaqlı 72 m² 1/11 3 ota",
+      "rooms": 3,
+      "area": 72.0,
+      "floor": 1,
+      "total_floors": 11,
+      "photo": "https://rahatemlak.az/images/property/417544/thumbnail/htR4ufkZbc9ZvYgx8O48u10sEh.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.452258
+    },
+    {
+      "id": "rahatemlak_413136",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/413136",
+      "price": 69900,
+      "title": "2 otaqlı yeni tikili",
+      "district": "Agentlik 69,900 AZN 2 otaqlı 50 m² 4/4 2 otaqlı ye",
       "rooms": 2,
       "area": 50.0,
-      "floor": 6,
-      "total_floors": 11,
-      "photo": "https://rahatemlak.az/images/property/432777/thumbnail/bQVG4PFApgzofA3w5TmB54En4E.jpg",
+      "floor": 4,
+      "total_floors": 4,
+      "photo": "https://rahatemlak.az/images/property/413136/thumbnail/vQdvDwyqMYtB4tw5HoRgR7QSPD.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851348
+      "timestamp": 1798851337.4522583
     },
     {
-      "id": "rahatemlak_419849",
+      "id": "rahatemlak_346340",
       "source": "rahatemlak",
       "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/419849",
-      "price": 207000,
+      "link": "https://rahatemlak.az/elan/346340",
+      "price": 1000,
+      "title": "2 otaqlı köhnə tikili",
+      "district": "Səbail",
+      "rooms": 2,
+      "area": 50.0,
+      "floor": 2,
+      "total_floors": 4,
+      "photo": "https://rahatemlak.az/images/property/346340/thumbnail/OJPDffuoGcKCVnASsNKLb0mbIy.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522586
+    },
+    {
+      "id": "rahatemlak_419419",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/419419",
+      "price": 350,
+      "title": "1 otaqlı yeni tikili",
+      "district": "Agentlik 350 AZN / Aylıq 1 otaqlı 32 m² 2/18 1 ota",
+      "rooms": 1,
+      "area": 32.0,
+      "floor": 2,
+      "total_floors": 18,
+      "photo": "https://rahatemlak.az/images/property/419419/thumbnail/Nu9WiRRmkazwgWIX6I3SiWvDsL.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522593
+    },
+    {
+      "id": "rahatemlak_417137",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/417137",
+      "price": 195000,
       "title": "3 otaqlı köhnə tikili",
       "district": "Xətai",
       "rooms": 3,
       "area": 80.0,
-      "floor": 2,
+      "floor": 3,
       "total_floors": 9,
-      "photo": "https://rahatemlak.az/images/property/419849/thumbnail/6fMuCTeP6oTP3Nq2Db3tcpqm4a.jpg",
+      "photo": "https://rahatemlak.az/images/property/417137/thumbnail/yfgAEox6SZz6zpQ8vrxKS1pX2D.jpg",
       "property_type": "menzil",
       "deal_type": "satis",
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851348
-    },
-    {
-      "id": "rahatemlak_416361",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/416361",
-      "price": 29000,
-      "title": "2 sot həyət / bağ evi",
-      "district": "Maştağa",
-      "rooms": 2,
-      "area": 25.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/416361/thumbnail/p1qt14WNa5maakx2GQdmDl9jOW.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.785135
-    },
-    {
-      "id": "rahatemlak_431728",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/431728",
-      "price": 107500,
-      "title": "3 otaqlı yeni tikili",
-      "district": "Agentlik 107,500 AZN 3 otaqlı 70 m² 2/11 3 otaqlı ",
-      "rooms": 3,
-      "area": 70.0,
-      "floor": 2,
-      "total_floors": 11,
-      "photo": "https://rahatemlak.az/images/property/431728/thumbnail/7Z5YeybKR4uxByiNOa6Rv8IFRm.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851353
-    },
-    {
-      "id": "rahatemlak_387700",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/387700",
-      "price": 92000,
-      "title": "2 otaqlı yeni tikili",
-      "district": "Agentlik 92,000 AZN 2 otaqlı 70 m² 1/11 2 otaqlı y",
-      "rooms": 2,
-      "area": 70.0,
-      "floor": 1,
-      "total_floors": 11,
-      "photo": "https://rahatemlak.az/images/property/387700/thumbnail/qnhvvTT8ThZrtIVQoWU3gWYS4M.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851353
-    },
-    {
-      "id": "rahatemlak_348769",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/348769",
-      "price": 60000,
-      "title": "1 sot həyət / bağ evi",
-      "district": "Agentlik 60,000 AZN 2 otaqlı 56 m² 1 sot həyət / b",
-      "rooms": 2,
-      "area": 56.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/348769/thumbnail/78PAKghoNwPbjtVfv24NuL8lEL.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851355
-    },
-    {
-      "id": "rahatemlak_432724",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432724",
-      "price": 140000,
-      "title": "3 otaqlı yeni tikili",
-      "district": "Agentlik 140,000 AZN 3 otaqlı 94 m² 4/8 3 otaqlı y",
-      "rooms": 3,
-      "area": 94.0,
-      "floor": 4,
-      "total_floors": 8,
-      "photo": "https://rahatemlak.az/images/property/432724/thumbnail/NVUOxcx8oQx62NWMZP5nCbVA6z.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851365
-    },
-    {
-      "id": "rahatemlak_405328",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/405328",
-      "price": 90000,
-      "title": "2 otaqlı yeni tikili",
-      "district": "Agentlik 90,000 AZN 2 otaqlı 70 m² 11/11 2 otaqlı ",
-      "rooms": 2,
-      "area": 70.0,
-      "floor": 11,
-      "total_floors": 11,
-      "photo": "https://rahatemlak.az/images/property/405328/thumbnail/XF55DgCVtTPnuMme9kIs7aoY6F.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851365
-    },
-    {
-      "id": "rahatemlak_432977",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432977",
-      "price": 46000,
-      "title": "2 sot həyət / bağ evi",
-      "district": "46,000 AZN 4 otaqlı 114 m² 2 sot həyət / bağ evi M",
-      "rooms": 4,
-      "area": 114.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/432977/thumbnail/GQG88aLemUfWAwtifJkBlZjVXB.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851367
-    },
-    {
-      "id": "rahatemlak_433014",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/433014",
-      "price": 265000,
-      "title": "3 otaqlı yeni tikili",
-      "district": "Yasamal",
-      "rooms": 3,
-      "area": 114.0,
-      "floor": 2,
-      "total_floors": 13,
-      "photo": "https://rahatemlak.az/images/property/433014/thumbnail/nrMpjgYwwSsA5Txtm8ZIxFSxq7.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851367
+      "timestamp": 1798851337.4522595
     },
     {
       "id": "rahatemlak_432996",
@@ -2578,87 +2618,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.785137
-    },
-    {
-      "id": "rahatemlak_433057",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/433057",
-      "price": 39000,
-      "title": "2 sot həyət / bağ evi",
-      "district": "39,000 AZN 4 otaqlı 98 m² 2 sot həyət / bağ evi Ma",
-      "rooms": 4,
-      "area": 98.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/433057/thumbnail/owBfv1IpGjhb4wyWIrvyIgHIuw.jpg",
-      "property_type": "ev_villa",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.785137
-    },
-    {
-      "id": "rahatemlak_432987",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432987",
-      "price": 188000,
-      "title": "2 otaqlı yeni tikili",
-      "district": "Yasamal",
-      "rooms": 2,
-      "area": 52.0,
-      "floor": 11,
-      "total_floors": 16,
-      "photo": "https://rahatemlak.az/images/property/432987/thumbnail/ckzgKw7zZcjVMsVCXYjS8eqd84.png",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851372
-    },
-    {
-      "id": "rahatemlak_432823",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432823",
-      "price": 250000,
-      "title": "50 m² obyekt",
-      "district": "250,000 AZN 50 m² 50 m² obyekt 1-ci mikrorayon q. ",
-      "rooms": null,
-      "area": 50.0,
-      "floor": null,
-      "total_floors": null,
-      "photo": "https://rahatemlak.az/images/property/432823/thumbnail/JAE1dNlfRH8GiOOXdusj5rcAeq.jpg",
-      "property_type": "kommersiya",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851372
-    },
-    {
-      "id": "rahatemlak_432967",
-      "source": "rahatemlak",
-      "source_name": "RahatEmlak.az",
-      "link": "https://rahatemlak.az/elan/432967",
-      "price": 380000,
-      "title": "3 otaqlı yeni tikili",
-      "district": "Nəsimi",
-      "rooms": 3,
-      "area": 112.0,
-      "floor": 3,
-      "total_floors": 15,
-      "photo": "https://rahatemlak.az/images/property/432967/thumbnail/M3NqhGfXY5mKPe6NPF3WYSKl8C.jpg",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832119.7851374
+      "timestamp": 1798851337.4522598
     },
     {
       "id": "rahatemlak_432869",
@@ -2678,7 +2638,127 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851374
+      "timestamp": 1798851337.4522598
+    },
+    {
+      "id": "rahatemlak_433014",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/433014",
+      "price": 265000,
+      "title": "3 otaqlı yeni tikili",
+      "district": "Yasamal",
+      "rooms": 3,
+      "area": 114.0,
+      "floor": 2,
+      "total_floors": 13,
+      "photo": "https://rahatemlak.az/images/property/433014/thumbnail/nrMpjgYwwSsA5Txtm8ZIxFSxq7.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.45226
+    },
+    {
+      "id": "rahatemlak_432977",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/432977",
+      "price": 46000,
+      "title": "2 sot həyət / bağ evi",
+      "district": "46,000 AZN 4 otaqlı 114 m² 2 sot həyət / bağ evi M",
+      "rooms": 4,
+      "area": 114.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://rahatemlak.az/images/property/432977/thumbnail/GQG88aLemUfWAwtifJkBlZjVXB.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522603
+    },
+    {
+      "id": "rahatemlak_432987",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/432987",
+      "price": 188000,
+      "title": "2 otaqlı yeni tikili",
+      "district": "Yasamal",
+      "rooms": 2,
+      "area": 52.0,
+      "floor": 11,
+      "total_floors": 16,
+      "photo": "https://rahatemlak.az/images/property/432987/thumbnail/ckzgKw7zZcjVMsVCXYjS8eqd84.png",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522605
+    },
+    {
+      "id": "rahatemlak_432967",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/432967",
+      "price": 380000,
+      "title": "3 otaqlı yeni tikili",
+      "district": "Nəsimi",
+      "rooms": 3,
+      "area": 112.0,
+      "floor": 3,
+      "total_floors": 15,
+      "photo": "https://rahatemlak.az/images/property/432967/thumbnail/M3NqhGfXY5mKPe6NPF3WYSKl8C.jpg",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.452261
+    },
+    {
+      "id": "rahatemlak_432823",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/432823",
+      "price": 250000,
+      "title": "50 m² obyekt",
+      "district": "250,000 AZN 50 m² 50 m² obyekt 1-ci mikrorayon q. ",
+      "rooms": null,
+      "area": 50.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://rahatemlak.az/images/property/432823/thumbnail/JAE1dNlfRH8GiOOXdusj5rcAeq.jpg",
+      "property_type": "kommersiya",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522612
+    },
+    {
+      "id": "rahatemlak_433057",
+      "source": "rahatemlak",
+      "source_name": "RahatEmlak.az",
+      "link": "https://rahatemlak.az/elan/433057",
+      "price": 39000,
+      "title": "2 sot həyət / bağ evi",
+      "district": "39,000 AZN 4 otaqlı 98 m² 2 sot həyət / bağ evi Ma",
+      "rooms": 4,
+      "area": 98.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://rahatemlak.az/images/property/433057/thumbnail/owBfv1IpGjhb4wyWIrvyIgHIuw.jpg",
+      "property_type": "ev_villa",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851337.4522612
     },
     {
       "id": "rahatemlak_415923",
@@ -2698,7 +2778,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851374
+      "timestamp": 1798851337.4522614
     },
     {
       "id": "rahatemlak_415927",
@@ -2718,7 +2798,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851377
+      "timestamp": 1798851337.4522617
     },
     {
       "id": "rahatemlak_433231",
@@ -2738,7 +2818,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851377
+      "timestamp": 1798851337.4522617
     },
     {
       "id": "rahatemlak_433230",
@@ -2758,7 +2838,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851377
+      "timestamp": 1798851337.452262
     },
     {
       "id": "rahatemlak_433229",
@@ -2778,7 +2858,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.785138
+      "timestamp": 1798851337.4522622
     },
     {
       "id": "rahatemlak_433228",
@@ -2798,7 +2878,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.785138
+      "timestamp": 1798851337.4522624
     },
     {
       "id": "rahatemlak_433227",
@@ -2818,7 +2898,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851381
+      "timestamp": 1798851337.4522626
     },
     {
       "id": "rahatemlak_433226",
@@ -2838,7 +2918,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851381
+      "timestamp": 1798851337.4522629
     },
     {
       "id": "rahatemlak_433225",
@@ -2858,7 +2938,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851381
+      "timestamp": 1798851337.452263
     },
     {
       "id": "rahatemlak_433223",
@@ -2878,7 +2958,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851384
+      "timestamp": 1798851337.4522634
     },
     {
       "id": "rahatemlak_433222",
@@ -2898,7 +2978,47 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832119.7851384
+      "timestamp": 1798851337.4522634
+    },
+    {
+      "id": "binatap_6429",
+      "source": "binatap",
+      "source_name": "BinaTap.az",
+      "link": "https://binatap.az/elan/satilir-2-otaqli-heyet-evi-bag-evi-60-m2-insaatcilar-metr-6429",
+      "price": 9112000,
+      "title": "Elan",
+      "district": "Yasamal",
+      "rooms": 2,
+      "area": 60.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://binatap.az/storage/2027/01/6429/86612/conversions/9d4c3478-4a8b-4e75-b2c1-b98e6bedfe74-card.webp",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851339.4976206
+    },
+    {
+      "id": "binatap_6428",
+      "source": "binatap",
+      "source_name": "BinaTap.az",
+      "link": "https://binatap.az/elan/satilir-8-otaqli-heyet-evi-bag-evi-600-m2-20-yanvar-metro-6428",
+      "price": 203400000,
+      "title": "Elan",
+      "district": "Yasamal",
+      "rooms": 8,
+      "area": 600.0,
+      "floor": null,
+      "total_floors": null,
+      "photo": "https://binatap.az/storage/2027/01/6428/86596/conversions/62ddd8dc-3719-4986-943f-eb6040aa60d9-card.webp",
+      "property_type": "menzil",
+      "deal_type": "satis",
+      "contact_name": "",
+      "contact_phone": "",
+      "is_new": true,
+      "timestamp": 1798851339.4976218
     },
     {
       "id": "binatap_6427",
@@ -2918,7 +3038,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7848983
+      "timestamp": 1798851339.497622
     },
     {
       "id": "binatap_6426",
@@ -2938,7 +3058,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784899
+      "timestamp": 1798851339.497622
     },
     {
       "id": "binatap_6425",
@@ -2958,7 +3078,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7848992
+      "timestamp": 1798851339.4976227
     },
     {
       "id": "binatap_6424",
@@ -2978,7 +3098,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7848995
+      "timestamp": 1798851339.4976232
     },
     {
       "id": "binatap_6423",
@@ -2998,7 +3118,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849002
+      "timestamp": 1798851339.4976234
     },
     {
       "id": "binatap_6421",
@@ -3018,7 +3138,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849004
+      "timestamp": 1798851339.497624
     },
     {
       "id": "binatap_5843",
@@ -3038,7 +3158,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849004
+      "timestamp": 1798851339.4976242
     },
     {
       "id": "binatap_5847",
@@ -3058,7 +3178,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849007
+      "timestamp": 1798851339.4976246
     },
     {
       "id": "binatap_5837",
@@ -3078,7 +3198,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849007
+      "timestamp": 1798851339.4976249
     },
     {
       "id": "binatap_5845",
@@ -3098,7 +3218,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784901
+      "timestamp": 1798851339.4976249
     },
     {
       "id": "binatap_4275",
@@ -3118,7 +3238,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849011
+      "timestamp": 1798851339.497625
     },
     {
       "id": "binatap_5844",
@@ -3138,7 +3258,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849011
+      "timestamp": 1798851339.4976254
     },
     {
       "id": "binatap_5841",
@@ -3158,7 +3278,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849014
+      "timestamp": 1798851339.4976256
     },
     {
       "id": "binatap_5871",
@@ -3178,7 +3298,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849014
+      "timestamp": 1798851339.4976258
     },
     {
       "id": "binatap_5887",
@@ -3198,7 +3318,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849014
+      "timestamp": 1798851339.497626
     },
     {
       "id": "binatap_5930",
@@ -3218,7 +3338,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849016
+      "timestamp": 1798851339.4976263
     },
     {
       "id": "binatap_5465",
@@ -3238,7 +3358,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849016
+      "timestamp": 1798851339.4976275
     },
     {
       "id": "binatap_5931",
@@ -3258,7 +3378,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849019
+      "timestamp": 1798851339.4976277
     },
     {
       "id": "binatap_3594",
@@ -3278,7 +3398,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849023
+      "timestamp": 1798851339.4976277
     },
     {
       "id": "binatap_2841",
@@ -3298,7 +3418,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849023
+      "timestamp": 1798851339.497628
     },
     {
       "id": "binatap_5469",
@@ -3318,10 +3438,10 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849026
+      "timestamp": 1798851339.4976282
     },
     {
-      "id": "binatap_6732341927",
+      "id": "binatap_2077880544",
       "source": "binatap",
       "source_name": "BinaTap.az",
       "link": "https://binatap.az/elan/satilir-3-otaqli-yeni-tikili-112-m2-8-noyabr-metrosu-nesim-834",
@@ -3338,7 +3458,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849026
+      "timestamp": 1798851339.4976285
     },
     {
       "id": "binatap_2923",
@@ -3358,7 +3478,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849028
+      "timestamp": 1798851339.4976287
     },
     {
       "id": "binatap_3705",
@@ -3378,7 +3498,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784903
+      "timestamp": 1798851339.497629
     },
     {
       "id": "binatap_4492",
@@ -3398,7 +3518,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849035
+      "timestamp": 1798851339.4976292
     },
     {
       "id": "binatap_5133",
@@ -3418,7 +3538,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849038
+      "timestamp": 1798851339.4976294
     },
     {
       "id": "binatap_3315",
@@ -3438,7 +3558,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784904
+      "timestamp": 1798851339.4976296
     },
     {
       "id": "binatap_2297",
@@ -3458,7 +3578,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784904
+      "timestamp": 1798851339.49763
     },
     {
       "id": "binatap_5642",
@@ -3478,7 +3598,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849042
+      "timestamp": 1798851339.49763
     },
     {
       "id": "binatap_5484",
@@ -3498,7 +3618,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849045
+      "timestamp": 1798851339.4976301
     },
     {
       "id": "binatap_6337",
@@ -3518,7 +3638,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849045
+      "timestamp": 1798851339.4976301
     },
     {
       "id": "binatap_1147",
@@ -3538,7 +3658,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849047
+      "timestamp": 1798851339.4976308
     },
     {
       "id": "binatap_1301",
@@ -3558,7 +3678,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849047
+      "timestamp": 1798851339.4976308
     },
     {
       "id": "binatap_4493",
@@ -3578,10 +3698,10 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784905
+      "timestamp": 1798851339.497631
     },
     {
-      "id": "binatap_3438212429",
+      "id": "binatap_2006973466",
       "source": "binatap",
       "source_name": "BinaTap.az",
       "link": "https://binatap.az/elan/satilir-5-otaqli-heyet-evi-bag-evi-580-m2-nesimi-metrosu-628",
@@ -3598,7 +3718,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849052
+      "timestamp": 1798851339.4976313
     },
     {
       "id": "binatap_5446",
@@ -3618,7 +3738,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849054
+      "timestamp": 1798851339.4976315
     },
     {
       "id": "binatap_5503",
@@ -3638,7 +3758,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849057
+      "timestamp": 1798851339.4976318
     },
     {
       "id": "binatap_5606",
@@ -3658,7 +3778,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849057
+      "timestamp": 1798851339.497632
     },
     {
       "id": "binatap_5681",
@@ -3678,7 +3798,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849061
+      "timestamp": 1798851339.497632
     },
     {
       "id": "binatap_5666",
@@ -3698,7 +3818,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849061
+      "timestamp": 1798851339.4976325
     },
     {
       "id": "binatap_5750",
@@ -3718,7 +3838,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849064
+      "timestamp": 1798851339.4976327
     },
     {
       "id": "binatap_5726",
@@ -3738,7 +3858,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849064
+      "timestamp": 1798851339.497633
     },
     {
       "id": "binatap_5710",
@@ -3758,7 +3878,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849069
+      "timestamp": 1798851339.497633
     },
     {
       "id": "binatap_5751",
@@ -3778,7 +3898,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.7849069
+      "timestamp": 1798851339.4976332
     },
     {
       "id": "binatap_5727",
@@ -3798,7 +3918,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784907
+      "timestamp": 1798851339.4976332
     },
     {
       "id": "binatap_5770",
@@ -3818,47 +3938,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832120.784907
-    },
-    {
-      "id": "binatap_3452",
-      "source": "binatap",
-      "source_name": "BinaTap.az",
-      "link": "https://binatap.az/elan/satilir-2-otaqli-yeni-tikili-84-m2-elmler-akademiyasi-metro-3452",
-      "price": 10335000,
-      "title": "Elan",
-      "district": "Yasamal",
-      "rooms": 2,
-      "area": 84.0,
-      "floor": 12,
-      "total_floors": 16,
-      "photo": "https://binatap.az/storage/2026/10/3452/47268/conversions/262d326f-7264-46e1-b18f-1271654c60d1-card.webp",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832120.7849076
-    },
-    {
-      "id": "binatap_5652",
-      "source": "binatap",
-      "source_name": "BinaTap.az",
-      "link": "https://binatap.az/elan/satilir-2-otaqli-yeni-tikili-68-m2-genclik-metrosu-neriman-5652",
-      "price": 10278000,
-      "title": "Elan",
-      "district": "Nərimanov",
-      "rooms": 2,
-      "area": 68.0,
-      "floor": 5,
-      "total_floors": 16,
-      "photo": "https://binatap.az/storage/2026/12/5652/76422/conversions/a693c954-45ff-4700-8f40-38eb55d9435e-card.webp",
-      "property_type": "menzil",
-      "deal_type": "satis",
-      "contact_name": "",
-      "contact_phone": "",
-      "is_new": true,
-      "timestamp": 1798832120.7849076
+      "timestamp": 1798851339.4976335
     },
     {
       "id": "etagi_14580230",
@@ -3878,7 +3958,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832124.0996165
+      "timestamp": 1798851341.2413254
     },
     {
       "id": "etagi_13737459",
@@ -3898,7 +3978,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832124.0996172
+      "timestamp": 1798851341.241326
     },
     {
       "id": "etagi_13737399",
@@ -3918,7 +3998,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832124.0996175
+      "timestamp": 1798851341.2413266
     },
     {
       "id": "etagi_13737336",
@@ -3938,7 +4018,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832124.0996175
+      "timestamp": 1798851341.2413268
     },
     {
       "id": "etagi_13737269",
@@ -3958,7 +4038,7 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832124.099618
+      "timestamp": 1798851341.2413273
     },
     {
       "id": "etagi_13732994",
@@ -3978,57 +4058,58 @@
       "contact_name": "",
       "contact_phone": "",
       "is_new": true,
-      "timestamp": 1798832124.0996182
+      "timestamp": 1798851341.2413278
     }
   ],
   "stats": {
-    "total": 199,
-    "avg_price": 4952015,
+    "total": 203,
+    "avg_price": 5824492,
     "by_source": {
-      "bina": 0,
+      "arenda": 4,
       "ev10": 0,
       "houses": 0,
       "emlakbazari": 0,
       "tikili": 0,
+      "bina": 0,
+      "yeniemlak": 43,
       "lalafo": 0,
       "emlak": 0,
-      "yeniemlak": 44,
       "villa": 0,
-      "tap": 0,
-      "vipemlak": 62,
+      "vipemlak": 63,
       "rahatemlak": 39,
       "yekemlak": 0,
+      "tap": 0,
       "kub": 0,
       "binatap": 48,
       "rns": 0,
-      "arenda": 0,
       "etagi": 6,
       "binalar": 0
     },
     "by_rooms": {
+      "1": 10,
+      "2": 50,
+      "3": 47,
       "None": 58,
-      "1": 9,
-      "2": 46,
-      "3": 51,
-      "4": 21,
+      "4": 22,
+      "8": 2,
+      "7": 3,
       "5": 5,
-      "6": 3,
       "20": 2,
-      "9": 2,
-      "7": 2
+      "6": 2,
+      "9": 2
     },
     "by_property_type": {
-      "torpaq": 14,
-      "ev_villa": 44,
-      "menzil": 126,
-      "kommersiya": 10,
-      "ofis": 5
+      "menzil": 134,
+      "ev_villa": 39,
+      "torpaq": 13,
+      "kommersiya": 13,
+      "ofis": 4
     },
     "by_deal_type": {
-      "satis": 183,
-      "kiraye": 16
+      "kiraye": 20,
+      "satis": 183
     }
   },
-  "scan_time": "2027-01-01T19:36:19.754644+00:00",
-  "scan_timestamp": 1798832179.7546606
+  "scan_time": "2027-01-02T00:55:41.595385+00:00",
+  "scan_timestamp": 1798851341.5954025
 }
